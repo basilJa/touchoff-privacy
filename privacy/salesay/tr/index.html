@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaleSay — Gizlilik politikası</title>
+<meta name="description" content="SaleSay’in ödeme bildirimlerini, duyuruları ve cihazdaki kayıtları işleme biçimi.">
+<link rel="canonical" href="https://basilja.github.io/touchoff-privacy/privacy/salesay/tr/">
+<link rel="alternate" hreflang="en" href="https://basilja.github.io/touchoff-privacy/privacy/salesay/">
+<link rel="alternate" hreflang="tr" href="https://basilja.github.io/touchoff-privacy/privacy/salesay/tr/">
+<style>
+  :root {
+    --bg:        #ebf0eb;
+    --surface:   #ffffff;
+    --ink:       #10160f;
+    --muted:     #56605a;
+    --accent:    #3a8f5c;
+    --accent-dk: #1c5032;
+    --line:      #dde5de;
+    --chip:      #f0f4f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:        #0a0d0b;
+      --surface:   #171b18;
+      --ink:       #f0f3f0;
+      --muted:     #9ba69e;
+      --accent:    #7dc38d;
+      --accent-dk: #a8d7b3;
+      --line:      #2a322c;
+      --chip:      #212722;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
+
+  header {
+    padding: 4.5rem 0 2.5rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 3rem;
+  }
+  .mark {
+    font-size: 2.6rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin: 0;
+    background: linear-gradient(105deg, var(--accent), var(--accent-dk));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .tagline {
+    margin: 0.5rem 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 2rem 0 0.4rem;
+    text-wrap: balance;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 3rem 0 0.75rem;
+    padding-top: 0.4rem;
+    text-wrap: balance;
+  }
+  h2::before {
+    content: "";
+    display: block;
+    width: 2rem;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--accent);
+    margin-bottom: 0.9rem;
+  }
+
+  p, li { color: var(--ink); }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.5rem; }
+  strong { font-weight: 650; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .lede {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1.5rem 1.6rem;
+    margin: 0 0 1rem;
+  }
+  .lede p:last-child { margin-bottom: 0; }
+
+  .facts {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.35rem 1.25rem;
+    margin: 1.5rem 0 0;
+    font-size: 0.92rem;
+  }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; }
+  .facts code {
+    background: var(--chip);
+    border-radius: 5px;
+    padding: 0.1em 0.4em;
+    font-size: 0.9em;
+  }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 1rem; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.94rem; }
+  th, td {
+    text-align: left;
+    padding: 0.65rem 0.9rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    font-weight: 650;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  td:first-child { white-space: nowrap; }
+  td code {
+    background: var(--chip);
+    border-radius: 5px;
+    padding: 0.1em 0.4em;
+    font-size: 0.88em;
+  }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 30rem) {
+    body { font-size: 16px; }
+    header { padding-top: 3rem; }
+    .mark { font-size: 2.1rem; }
+    h1 { font-size: 1.55rem; }
+    td:first-child { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap" id="salesay">
+  <header>
+    <p class="mark">SaleSay</p>
+    <p class="tagline">basilbase</p>
+  </header>
+  <p><a href="../" lang="en" hreflang="en">English</a></p>
+  <h1>Gizlilik politikası</h1>
+  <p class="meta">Son güncelleme 10 Aralık 2026</p>
+  <h2>Bildirim erişimi ve seslendirme</h2>
+  <p>SaleSay, uygulamada kabul edip Android bildirim erişimine izin verdiğinizde seçtiğiniz ödeme uygulamalarının bildirim başlıklarını ve metinlerini okur. Ekran kapalıyken de desteklenen bildirimlerdeki gelen ödeme tutarını ve gönderen adını duyurur. Android’de yapılandırdığınız metin okuma motorunu kullanır ve Android’in cihazda çalışabildiğini bildirdiği kurulu bir sesi seçer. SaleSay ağ izni içermez ve bu alanları bir basilbase hizmetine göndermez.</p>
+  <h2>Bu cihazda tutulanlar</h2>
+  <p>SaleSay tanınan ödeme tutarlarını, para birimlerini, gönderen adlarını, kaynak uygulama paketlerini ve zamanlarını saklar. Ayarlar, çift kayıt denetimi için kullanılan özet değerler ve öğrettiğiniz kurallar cihazda tutulur. Tanınmayan son bir bildirim örneği, alanlarını işaretleyebilmeniz için en çok 15 dakika işlem belleğinde tutulabilir. Süresi dolunca örnek kaldırılır ve örneğin tamamı yerine öğretilen kural saklanır. Bu uygulama kayıtlarının yedeklenmesi ve cihazlar arasında aktarılması kapalıdır.</p>
+  <p>SaleSay hesap, reklam SDK’sı, analitik SDK’sı veya uzaktan çökme raporlaması içermez. Gizli ve tanınmayan bildirimleri cihazda sayar.</p>
+  <h2>Seçimleriniz</h2>
+  <p>Ayarlar’dan rızanızı geri alabilir, Android bildirim erişimini açıp sistem iznini iptal edebilir ve ödeme geçmişiyle sayaçları temizleyebilirsiniz. Cüzdanlar’da öğrenilen biçimi veya seçili uygulamayı kaldırarak kuralı silebilirsiniz. Geçmiş, silene veya SaleSay’i kaldırana kadar cihazda kalır.</p>
+  <p>CSV dışa aktarırken Android kayıt konumunu sorar. Dosya seçili dönemin ödeme kayıtlarını içerir. Bir bulut depolama sağlayıcısı seçerseniz sağlayıcı dosyayı kendi koşulları kapsamında alabilir. Dışa aktarılmış kopyayı kaydettiğiniz konumdan yönetebilirsiniz.</p>
+  <h2>Android erişimleri</h2>
+  <p>Bildirim erişimi, Android’in SaleSay’i bildirim olaylarını okumak için bağlamasını sağlar. Açılış erişimi, dinlemeyi ve gün sonu özetini Android açıldıktan sonra yeniden kurar. Uyandırma kilidi, seslendirme sırasında işlemciyi sınırlı süre kullanılabilir tutar. AndroidX’in dahili imza izni, uygulama içindeki alıcıları korur.</p>
+  <p>SaleSay esnafa yöneliktir. Gizlilik soruları ve politika güncellemeleri için <a href="mailto:contact@basilbase.com">contact@basilbase.com</a> adresine ulaşabilirsiniz.</p>
+</main>
+</body>
+</html>
