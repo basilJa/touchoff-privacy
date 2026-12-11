@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SayIt — Privacy Policy</title>
+<meta name="description" content="How SayIt by basilbase handles your data.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔔</text></svg>">
+<style>
+  :root {
+    --bg:        #ebf0eb;
+    --surface:   #ffffff;
+    --ink:       #10160f;
+    --muted:     #56605a;
+    --accent:    #3a8f5c;
+    --accent-dk: #1c5032;
+    --line:      #dde5de;
+    --chip:      #f0f4f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:        #0a0d0b;
+      --surface:   #171b18;
+      --ink:       #f0f3f0;
+      --muted:     #9ba69e;
+      --accent:    #7dc38d;
+      --accent-dk: #a8d7b3;
+      --line:      #2a322c;
+      --chip:      #212722;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
+
+  header {
+    padding: 4.5rem 0 2.5rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 3rem;
+  }
+  .mark {
+    font-size: 2.6rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin: 0;
+    background: linear-gradient(105deg, var(--accent), var(--accent-dk));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .tagline {
+    margin: 0.5rem 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 2rem 0 0.4rem;
+    text-wrap: balance;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 3rem 0 0.75rem;
+    padding-top: 0.4rem;
+    text-wrap: balance;
+  }
+  h2::before {
+    content: "";
+    display: block;
+    width: 2rem;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--accent);
+    margin-bottom: 0.9rem;
+  }
+
+  p, li { color: var(--ink); }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: 0.5rem; }
+  strong { font-weight: 650; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .lede {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1.5rem 1.6rem;
+    margin: 0 0 1rem;
+  }
+  .lede p:last-child { margin-bottom: 0; }
+
+  .facts {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.35rem 1.25rem;
+    margin: 1.5rem 0 0;
+    font-size: 0.92rem;
+  }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; }
+  .facts code {
+    background: var(--chip);
+    border-radius: 5px;
+    padding: 0.1em 0.4em;
+    font-size: 0.9em;
+  }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 1rem; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.94rem; }
+  th, td {
+    text-align: left;
+    padding: 0.65rem 0.9rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    font-weight: 650;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  td:first-child { white-space: nowrap; }
+  td code {
+    background: var(--chip);
+    border-radius: 5px;
+    padding: 0.1em 0.4em;
+    font-size: 0.88em;
+  }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 30rem) {
+    body { font-size: 16px; }
+    header { padding-top: 3rem; }
+    .mark { font-size: 2.1rem; }
+    h1 { font-size: 1.55rem; }
+    td:first-child { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="mark">SayIt</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated 11 December 2026 · App <code>software.basilbase.sayit</code> · Developer basilbase · Contact <a href="mailto:contact@basilbase.com">contact@basilbase.com</a></p>
+  </header>
+<h2 >SayIt: Notification Reader</h2>
+<p >SayIt (software.basilbase.sayit) reads your notifications aloud with the text-to-speech voice already on your phone. SayIt shows a small banner ad from Google AdMob; besides the banner, SayIt goes online only when you tap Download for an optional SayIt Pro on-device model, which is downloaded from huggingface.co (the model publisher&#8217;s official page); no notification text or personal data is sent with that request. There is no server of ours and no account.</p>
+<p ><strong>Your notifications.</strong> SayIt uses Android&#8217;s notification access only to read notifications aloud. Their content is processed on the phone and is never uploaded, shared or passed to the ad SDK. The optional notification history and all settings are stored privately on the phone, are left out of cloud backups, and can be cleared or switched off at any time.</p>
+<p ><strong>SayIt Pro.</strong> Cash-register mode reads payment notifications from the wallet and bank apps you choose and keeps a ledger (amounts, senders, times) only on your phone; it is left out of cloud backups and you can clear it at any time. &#8220;What did I miss?&#8221; keeps the last 24 hours of notification text on the phone to build a spoken summary. Smart profiles use the Bluetooth permission only to see which audio device connects. A voice per app or contact uses the text-to-speech engines on your phone. On-device AI summaries and &#8220;read what matters&#8221; run on your phone; no notification text leaves it. Purchases are handled by Google Play; we receive no payment details.</p>
+<p ><strong>Advertising (Google AdMob).</strong> To serve, measure and protect ads, the Google Mobile Ads SDK collects and shares with Google the advertising ID and other device identifiers, approximate location derived from the IP address, interactions with the ad and the app, and crash and diagnostic data about the ad. Google uses this under its own policy: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. In the EEA, the UK and Switzerland, SayIt asks for consent through Google&#8217;s consent form, and Privacy → Ad privacy settings lets you change that choice at any time. You can reset or delete your advertising ID in Android settings (Google → Ads, or Privacy → Ads). basilbase receives only aggregate reports from AdMob, never data about you.</p>
+<p ><strong>Security, retention and deletion.</strong> SayIt&#8217;s data is stored only in its private storage on your phone, protected by Android&#8217;s app sandbox, and is never sent to us. It stays until you delete it in the app, clear the app&#8217;s storage or uninstall SayIt. If Android backup is on in your phone settings, Android may copy SayIt&#8217;s settings to your Google account backup; the notification history is excluded from it. See <a href="#android-data-handling">How our Android apps handle and protect your data</a> above.</p>
+<p ><strong>Children.</strong> SayIt is a general-purpose tool and is not directed at children under 13. We collect no data from anyone; the ad SDK&#8217;s collection is described above.</p>
+
+<h2  id="android-data-handling">How our Android apps handle and protect your data</h2>
+<p >This section applies to every Android app published by basilbase under the package name software.basilbase.*, including all the apps listed below. Each app&#8217;s own section adds what is specific to it.</p>
+<p ><strong>What we collect.</strong> Nothing. The apps have no account, no sign-up and no server of ours. What you create or set in an app (for example timers, rules, notes, lists, recordings or settings) is stored on your phone and is never sent to us. We cannot see it, and we hold no database in which you could appear.</p>
+<p ><strong>How it is protected.</strong> App data is kept in the app&#8217;s private storage, which Android&#8217;s app sandbox shuts off from other apps. Apps that hold sensitive content add their own protection, described in their section (for example an encrypted database, or exclusion from cloud backup). Content an app reads to do its job, such as notification text, speech, location or your screen, is processed on the phone and is never passed to the advertising SDK. Where an app shows ads, the Google Mobile Ads SDK talks to Google over an encrypted connection (HTTPS); the apps make no other network connections of their own unless their section says so.</p>
+<p ><strong>Who data is shared with.</strong> We do not sell, rent or share your data. Where an app shows a banner ad, Google, as the ad provider, collects the data described in that app&#8217;s &#8220;Advertising (Google AdMob)&#8221; paragraph under Google&#8217;s own policy. We receive only aggregate reports from Google Play and AdMob, such as install counts or ad earnings, never data about you.</p>
+<p ><strong>How long it is kept.</strong> Data stays on your phone until you delete it in the app, clear the app&#8217;s storage in Android settings, or uninstall the app; uninstalling removes it from the phone. If an app allows Android&#8217;s own backup, a copy may also be kept in your Google account backup, managed by Google; each app&#8217;s section says whether it does. Files you export yourself stay wherever you save or send them.</p>
+<p ><strong>Your choices and deletion requests.</strong> You can delete your data at any time in the app or in Android settings, withdraw permissions in Android settings, change your ad consent in the app where it applies, and reset or delete your advertising ID in Android settings (Google &#8594; Ads, or Privacy &#8594; Ads). Because we hold no data about you, there is nothing for us to delete on our side; if you have a question or need help removing data, write to <a href="mailto:contact@basilbase.com">contact@basilbase.com</a> and we will answer.</p>
+
+  <footer>basilbase · <a href="mailto:contact@basilbase.com">contact@basilbase.com</a></footer>
+</div>
+</body>
+</html>
